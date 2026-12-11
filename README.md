@@ -10,7 +10,7 @@ Jalankan scan & triage per modul atau sekaligus, dengan output terminal berwarna
 ![Platform](https://img.shields.io/badge/platform-Kali%20Linux%20%7C%20Debian-557C94?logo=kalilinux&logoColor=white)
 ![Version](https://img.shields.io/badge/version-1.0.0-7d6bff)
 
-<img src="docs/demo-terminal.svg" alt="Contoh menjalankan premanterminal-soc.sh" width="900">
+<img src="demo-terminal.svg" alt="Contoh menjalankan premanterminal-soc.sh" width="900">
 
 </div>
 
