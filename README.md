@@ -191,7 +191,7 @@ Format: `<TAHUN>-<BULAN 2 digit>-<NamaBulan>` (Januari … Desember) dan `<jenis
 `summary_*.html` menampilkan kartu ringkasan, progress bar checks, tabel durasi per modul dengan tautan ke laporan masing-masing, dan output lengkap yang bisa dilipat. Tema gelap/terang mengikuti pengaturan sistem, dan file bersifat mandiri (tanpa CDN), sehingga aman dibuka offline.
 
 <div align="center">
-<img src="docs/report-preview.svg" alt="Pratinjau laporan HTML summary" width="900">
+<img src="report-preview.svg" alt="Pratinjau laporan HTML summary" width="900">
 </div>
 
 Buka dengan:
