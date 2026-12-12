@@ -72,7 +72,7 @@ sudo apt install -y nmap nikto sslscan dnsutils whois lynis tshark iproute2
 ## Instalasi
 
 ```bash
-git clone https://github.com/premanterminal/premanterminal-scanner.git
+git clone https://github.com/premanterminal/premanterminal-soc.git
 cd premanterminal-scanner
 chmod +x premanterminal-soc.sh
 ./premanterminal-soc.sh --help
