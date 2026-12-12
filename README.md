@@ -73,7 +73,7 @@ sudo apt install -y nmap nikto sslscan dnsutils whois lynis tshark iproute2
 
 ```bash
 git clone https://github.com/premanterminal/premanterminal-soc.git
-cd premanterminal-scanner
+cd premanterminal-soc
 chmod +x premanterminal-soc.sh
 ./premanterminal-soc.sh --help
 ```
@@ -272,7 +272,7 @@ Pull request dan issue sangat diterima.
 
 ## Lisensi
 
-Proyek ini dirilis di bawah **[GNU General Public License v3.0 atau yang lebih baru (GPL-3.0-or-later)](https://github.com/premanterminal/premanterminal-scanner/blob/main/LICENSE)**.
+Proyek ini dirilis di bawah **[GNU General Public License v3.0 atau yang lebih baru (GPL-3.0-or-later)](https://github.com/premanterminal/premanterminal-soc/blob/main/LICENSE)**.
 
 ```text
 Copyright (C) 2026 premanterminal
