@@ -5,7 +5,7 @@
 **Toolkit Security Operations Center (SOC) satu-file untuk Kali Linux.**
 Jalankan scan & triage per modul atau sekaligus, dengan output terminal berwarna, spinner, dan laporan **TXT + HTML** bergaya k6.
 
-[![License: GPL v3+](https://img.shields.io/badge/License-GPL--3.0--or--later-blue.svg)](https://github.com/premanterminal/premanterminal-scanner/blob/main/LICENSE)
+[![License: GPL v3+](https://img.shields.io/badge/License-GPL--3.0--or--later-blue.svg)](https://github.com/premanterminal/premanterminal-soc/blob/main/LICENSE)
 ![Shell](https://img.shields.io/badge/shell-bash-4EAA25?logo=gnubash&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Kali%20Linux%20%7C%20Debian-557C94?logo=kalilinux&logoColor=white)
 ![Version](https://img.shields.io/badge/version-1.0.0-7d6bff)
